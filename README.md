@@ -24,11 +24,11 @@ Customers can verify the authenticity and integrity of downloaded ClaspOS binari
 
 | Platform / Binary | Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `ClaspOs-0.7.3-windows.exe` | 90.15 MB | `13cda0b33e9615e1ab5be8358c57a8dae2baa75768ddb32f59a5d6346b9ebab2` |
-| `ClaspOs-0.7.3-mac-applesilicon.dmg` | 104.15 MB | `815a64e9951f672672bf67ac63bfebe74dcb3433eca1443f97cd096cff1b809b` |
-| `ClaspOs-0.7.3-mac-intel.dmg` | 108.35 MB | `2f7f0849ce347d1212c1aa47c71ef2be53d2a7221af0d076a7a7477fcbc1f483` |
-| `ClaspOs-0.7.3-linux.AppImage` | 115.40 MB | `8b408102bead42eb2eda9a7ea196043ce1506b57216c655f575029365707edd3` |
-| `ClaspOs-0.7.3-mac-universal.dmg` | 181.24 MB | `5b3b7c941b8d565e18b7416c46510def09a3d36514a76c3f7e2f627da9c3e609` |
+| `ClaspOs-0.7.3-windows.exe` | 90.21 MB | `804e05deee55688bb8c44df672a243e95051e7b34ee0be7ad25d7c67cee7525b` |
+| `ClaspOs-0.7.3-mac-applesilicon.dmg` | 104.18 MB | `b0f428d1e8feefc880e3fa3601b64e247d66f4c9c3dad602ad606473067d3d29` |
+| `ClaspOs-0.7.3-mac-intel.dmg` | 108.44 MB | `b2926c852c9a52f25d8fa0280de10887d2f18c9fe68c1c8537762d2cc6ffd1b0` |
+| `ClaspOs-0.7.3-linux.AppImage` | 115.47 MB | `5f49111e51673e788723368a1851126cb37afb513bd8c5000a6975ff315212fd` |
+| `ClaspOs-0.7.3-mac-universal.dmg` | 181.26 MB | `d144570e784c27f636ed0fb6111c0be2db897e6d056b13f3874394ad0a7d5b38` |
 
 #### How to Verify Locally:
 * **macOS / Linux**: `shasum -a 256 <filename>` (or `sha256sum -c SHA256SUMS.txt`)
