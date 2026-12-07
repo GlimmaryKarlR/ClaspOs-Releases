@@ -7,3 +7,63 @@ Public distribution repository for **ClaspOS** standalone workstation binaries a
 ---
 
 ## Latest Release: v0.7.5
+
+
+What it is?
+ClaspOS is a local-first agentic operating layer for a workstation. It connects AI models to the software, local hardware, and files already on your machine — so work happens where your data already lives, not in a cloud chat window.
+The idea comes from Asimov's Foundation: a "clasp" is two or more robots sharing one mind. ClaspOS brings that to a computer. It gathers your existing applications, network-connected devices, and AI models into one place, then coordinates them to produce real files and real outcomes — not just chat text.
+The guiding principle: AI should do the busy work, so you can think.
+The three core actions
+CLASP — Prompt devices and apps directly in chat. The system discovers hardware on your local network and software already installed on your machine. Tag @device or @app in a conversation and ClaspOS speaks the manufacturer's native protocol to execute the work.
+CLUSTER — Put AI, hardware, and humans in the same prompt. One click assembles a team from your tools, industry rules, and neighboring domain specialists. Agents plan, critique, and write verified files to real folders behind human approval gates.
+MOBILE — Control the whole stack from your phone. Pair a mobile device to the workstation with zero cloud storage, trigger runs remotely, and communicate over encrypted links.
+How it works
+1. Discover — The workstation scans installed applications and local network devices, building a live map of what it can control.
+2. Keep data internal — Use local open-weight models, custom endpoints, or Bring Your Own Cloud secured with your own identity provider. The On-Prem Data Lock blocks outbound traffic when enabled.
+3. Dispatch — Describe the outcome you want. A coordinated agent team works across your tools, audits its own output, and saves finished artifacts to your project folders.
+Nothing executes live without review. Emitters run in dry-run mode and write verified files behind configurable approval gates.
+What's in the box
+- 77 industries covering domain rules, standards, file formats, and protocols
+- 1,340+ mapped devices and applications with native software hooks and local hardware protocols
+- 42 baseline hubs — ready-to-run starter stacks
+- 70+ emitter stacks — each with 20 tested targets and companion audit manifests
+- 10+ model providers — local open models or your own cloud endpoints
+- An Industry Atlas — a visual map of every device-to-application clasp
+Architecture
+ClaspOS is a local web application. A React interface runs in a window; a Node server on localhost:3000 does the real work — device discovery, application control, file writes, and agent orchestration. The browser only renders. All privilege stays in the local server and main process.
+The server exposes REST endpoints for chat, cluster dispatch, devices, memory, and learning. The UI speaks to it over loopback. The Electron build wraps both into a native desktop app; the launcher scripts start the same server and open it in a browser window.
+Two kinds of work
+Unregulated workflows handle data without special obligations — design, engineering, creative, manufacturing, and other general work. Every new installation starts with 15 free runs. After that, the user chooses to continue with low-cost run packs or move to a regulated seat.
+Regulated workflows handle protected data — health records, financial records, legal privilege, government systems, safety-critical operations. The regulated seat unlocks every industry, data control with zero-knowledge redaction, vector caching, immutable audit trails, and decisions records. Runs are purchased in fixed packs, so capability never scales past an approval boundary without a deliberate choice. Regulated industries appear locked until that seat is active.
+Data control and on-prem lock
+The On-Prem Data Lock is a genuine no-egress boundary. When enabled:
+- Cloud model calls are blocked at the client, with no environment-key fallback
+- Analytics and telemetry are killed before initialization
+- Web automation goes offline
+- External webhooks are blocked
+- Learning debriefs skip cloud distillation and stay deterministic
+- Local lessons and vector memory never leave the machine
+Authorization and license heartbeats are exempt — they carry metadata only, never prompts, files, or learned content.
+Learning — the Company LLM Hat
+ClaspOS learns from the work done on a machine. Every lesson records the seat that taught it, and lessons are merged into an industry master so knowledge is shared across a company while provenance is preserved. Rules are tagged by software and terminology so they can be found and filtered inside large industries. Learned rules outrank static presets, so the system reflects what people actually do.
+The Company LLM Hat is a small local model overlay trained only on that machine's workflow, lesson, and vault signals. It can be inspected, exported, retrained, reconfigured, or reset — and each of those actions writes a decision record.
+Decision records and governance
+For material AI-influenced actions, ClaspOS records:
+- authority — what the system was allowed to do (extract, recommend, decide, act)
+- decision owner and accountable owner
+- policy limits enforced outside the model
+- approval requirements
+- evidence retained
+- control restoration — when and how authority was restored after an incident
+These records are frozen, append-only, and attached to emitter output, model training events, and learned lessons. The enterprise governance layer adds roles, tenants, team scoping, and least-privilege checks.
+Security
+- Loopback-only binding by default — the workstation is not reachable from the LAN unless you explicitly opt in
+- Sandboxed renderer with context isolation and no Node integration in page content
+- Native protocols and app launches are performed by the main process, never by page JavaScript
+- Post-quantum session layer based on ML-KEM-768 key exchange, SHAKE256 key derivation, and ChaCha20-Poly1305 records, with replay protection
+- All emitted work includes a companion audit map with provenance, safety policy, and source hash
+- Emitters produce verified, synthetic dry-run artifacts — they do not drive live EHR systems, adjudicate real claims, or write to production databases
+- Data Control redaction and vector caching are implemented locally; they are not a substitute for a reviewed compliance program
+- The post-quantum layer is construction-compatible and audited in-repo, but has not passed formal FIPS validation or external cryptanalysis
+- Regulated-seat governance is in the software; legal and regulatory sign-off remains with the institution
+ClaspOS is a control system for local AI work. It gives an institution the evidence to show what it authorized, what limits it set, who stayed accountable, and how control would be restored — but accountability itself remains with the people and the organization.
