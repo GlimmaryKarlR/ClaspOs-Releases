@@ -10,12 +10,16 @@ Public distribution repository for **ClaspOS** standalone workstation binaries a
 
 
 What it is?
+
 ClaspOS is a local-first agentic operating layer for a workstation. It connects AI models to the software, local hardware, and files already on your machine — so work happens where your data already lives, not in a cloud chat window.
 The idea comes from Asimov's Foundation: a "clasp" is two or more robots sharing one mind. ClaspOS brings that to a computer. It gathers your existing applications, network-connected devices, and AI models into one place, then coordinates them to produce real files and real outcomes — not just chat text.
-The guiding principle: AI should do the busy work, so you can think.
+
 The three core actions
+
 CLASP — Prompt devices and apps directly in chat. The system discovers hardware on your local network and software already installed on your machine. Tag @device or @app in a conversation and ClaspOS speaks the manufacturer's native protocol to execute the work.
+
 CLUSTER — Put AI, hardware, and humans in the same prompt. One click assembles a team from your tools, industry rules, and neighboring domain specialists. Agents plan, critique, and write verified files to real folders behind human approval gates.
+
 MOBILE — Control the whole stack from your phone. Pair a mobile device to the workstation with zero cloud storage, trigger runs remotely, and communicate over encrypted links.
 How it works
 1. Discover — The workstation scans installed applications and local network devices, building a live map of what it can control.
@@ -29,6 +33,7 @@ What's in the box
 - 70+ emitter stacks — each with 20 tested targets and companion audit manifests
 - 10+ model providers — local open models or your own cloud endpoints
 - An Industry Atlas — a visual map of every device-to-application clasp
+- 
 Architecture
 ClaspOS is a local web application. A React interface runs in a window; a Node server on localhost:3000 does the real work — device discovery, application control, file writes, and agent orchestration. The browser only renders. All privilege stays in the local server and main process.
 The server exposes REST endpoints for chat, cluster dispatch, devices, memory, and learning. The UI speaks to it over loopback. The Electron build wraps both into a native desktop app; the launcher scripts start the same server and open it in a browser window.
