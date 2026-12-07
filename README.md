@@ -67,3 +67,44 @@ Security
 - The post-quantum layer is construction-compatible and audited in-repo, but has not passed formal FIPS validation or external cryptanalysis
 - Regulated-seat governance is in the software; legal and regulatory sign-off remains with the institution
 ClaspOS is a control system for local AI work. It gives an institution the evidence to show what it authorized, what limits it set, who stayed accountable, and how control would be restored — but accountability itself remains with the people and the organization.
+
+Quick Start
+Install
+One-line install (no dependencies):
+# macOS / Linux
+curl -fsSL https://raw.githubusercontent.com/GlimmaryKarlR/ClaspOs-Releases/main/install.sh | bash
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/GlimmaryKarlR/ClaspOs-Releases/main/install.ps1 | iex
+Or download a native installer: macOS (Apple Silicon / Intel), Windows, or Linux from the latest release.
+Run from source
+git clone <repo>
+cd clasp
+npm install
+npm run dev
+Open http://localhost:3000. First launch discovers your local apps and network devices, then shows the workspace.
+
+
+First task
+
+in the sidebar - click initiate clasp.
+
+1. Describe an outcome, not a chat question — "Draft a 3-page report from the Q3 CSVs on my Desktop."
+2. Tag what you want used — @excel, @indesign, or a discovered device.
+3. Pick a Clasp (one app) or Cluster (a team of agents).
+4. Review the output in the artifact folder. Nothing writes live until you approve.
+Where things go
+Path	What's there
+dist/	Built web UI
+dist/server.cjs	Bundled local server
+data/	Seat state, run counters, workflow capture
+memory/lessons/	Per-seat lessons + industry master
+Cluster_Artifacts/	Generated files, manifests, app learnings
+
+First-run checklist
+- Local apps and devices appear in the Devices panel
+- A model provider is configured (local Ollama or your own key)
+- On-Prem Data Lock is set the way you want (Settings → Shield)
+- Free-run counter shows 15
+- One test task completes and writes a file you can open
+
+
