@@ -1,4 +1,4 @@
-# ClaspShell one-line installer for Windows.
+﻿# ClaspShell one-line installer for Windows.
 # Usage (PowerShell): irm https://raw.githubusercontent.com/GlimmaryKarlR/ClaspOs-Releases/main/install.ps1 | iex
 $ErrorActionPreference = 'Stop'
 # TLS 1.2 is required on Windows PowerShell 5.1; on PS7 these flags are inert.
