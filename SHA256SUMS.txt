@@ -1,4 +1,4 @@
-426eb7f64d1c4342a65d028ce7e199ff183a2b9ca04ea69bc347ece82d4abe4e  ClaspOs-0.7.7-windows.exe
-3998328936a43714c875197e38279d65157d60d65a2c994eab9fea7fd767b96c  ClaspOs-0.7.7-mac-applesilicon.dmg
-c6680f18d7b93f55cdab6fd9dbe373ce7951b7a124a3ca90b2e50850692abb79  ClaspOs-0.7.7-mac-intel.dmg
-6a3fda225b23ec11d0e4fcfaa75d7447ac644369fbd7b5de419504f97d48a3cc  ClaspOs-0.7.7-linux.AppImage
+4dcc62fe169c3b35a4750c09002396d0acc73c696bbf3f34e36e45e04c10928e  ClaspOs-0.7.8-windows.exe
+e2b408792fac8a49c9f5e73f720f9e38d6d1163e255cdc0ea27b46ffca7a317e  ClaspOs-0.7.8-mac-applesilicon.dmg
+8c9efb627df747c0c1a9b4cf7f275d5ef9e8e9e1770874b444b8e3b710175dbd  ClaspOs-0.7.8-mac-intel.dmg
+c225695a0e7ab6913b3f20a59cb91e2381510985c3f840e8a896cbd1993495c9  ClaspOs-0.7.8-linux.AppImage
