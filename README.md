@@ -79,18 +79,16 @@ ClaspOS is a control system for local AI work. It gives an institution the evide
 
 Quick Start
 Install
+
 One-line install (no dependencies):
 # macOS / Linux
 curl -fsSL https://raw.githubusercontent.com/GlimmaryKarlR/ClaspOs-Releases/main/install.sh | bash
+
 # Windows (PowerShell)
+
 irm https://raw.githubusercontent.com/GlimmaryKarlR/ClaspOs-Releases/main/install.ps1 | iex
+
 Or download a native installer: macOS (Apple Silicon / Intel), Windows, or Linux from the latest release.
-Run from source
-git clone <repo>
-cd clasp
-npm install
-npm run dev
-Open http://localhost:3000. First launch discovers your local apps and network devices, then shows the workspace.
 
 
 First task
