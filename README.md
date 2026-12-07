@@ -33,22 +33,23 @@ What's in the box
 - 70+ emitter stacks — each with 20 tested targets and companion audit manifests
 - 10+ model providers — local open models or your own cloud endpoints
 - An Industry Atlas — a visual map of every device-to-application clasp
-- 
+
 Architecture
 ClaspOS is a local web application. A React interface runs in a window; a Node server on localhost:3000 does the real work — device discovery, application control, file writes, and agent orchestration. The browser only renders. All privilege stays in the local server and main process.
-The server exposes REST endpoints for chat, cluster dispatch, devices, memory, and learning. The UI speaks to it over loopback. The Electron build wraps both into a native desktop app; the launcher scripts start the same server and open it in a browser window.
+
 Two kinds of work
 Unregulated workflows handle data without special obligations — design, engineering, creative, manufacturing, and other general work. Every new installation starts with 15 free runs. After that, the user chooses to continue with low-cost run packs or move to a regulated seat.
 Regulated workflows handle protected data — health records, financial records, legal privilege, government systems, safety-critical operations. The regulated seat unlocks every industry, data control with zero-knowledge redaction, vector caching, immutable audit trails, and decisions records. Runs are purchased in fixed packs, so capability never scales past an approval boundary without a deliberate choice. Regulated industries appear locked until that seat is active.
-Data control and on-prem lock
-The On-Prem Data Lock is a genuine no-egress boundary. When enabled:
+
+Data control and on-prem 
+When enabled:
 - Cloud model calls are blocked at the client, with no environment-key fallback
 - Analytics and telemetry are killed before initialization
 - Web automation goes offline
 - External webhooks are blocked
 - Learning debriefs skip cloud distillation and stay deterministic
 - Local lessons and vector memory never leave the machine
-Authorization and license heartbeats are exempt — they carry metadata only, never prompts, files, or learned content.
+
 Learning — the Company LLM Hat
 ClaspOS learns from the work done on a machine. Every lesson records the seat that taught it, and lessons are merged into an industry master so knowledge is shared across a company while provenance is preserved. Rules are tagged by software and terminology so they can be found and filtered inside large industries. Learned rules outrank static presets, so the system reflects what people actually do.
 The Company LLM Hat is a small local model overlay trained only on that machine's workflow, lesson, and vault signals. It can be inspected, exported, retrained, reconfigured, or reset — and each of those actions writes a decision record.
@@ -61,6 +62,7 @@ For material AI-influenced actions, ClaspOS records:
 - evidence retained
 - control restoration — when and how authority was restored after an incident
 These records are frozen, append-only, and attached to emitter output, model training events, and learned lessons. The enterprise governance layer adds roles, tenants, team scoping, and least-privilege checks.
+
 Security
 - Loopback-only binding by default — the workstation is not reachable from the LAN unless you explicitly opt in
 - Sandboxed renderer with context isolation and no Node integration in page content
