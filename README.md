@@ -39,6 +39,7 @@ ClaspOS is a local web application. A React interface runs in a window; a Node s
 
 Two kinds of work
 Unregulated workflows handle data without special obligations — design, engineering, creative, manufacturing, and other general work. Every new installation starts with 15 free runs. After that, the user chooses to continue with low-cost run packs or move to a regulated seat.
+
 Regulated workflows handle protected data — health records, financial records, legal privilege, government systems, safety-critical operations. The regulated seat unlocks every industry, data control with zero-knowledge redaction, vector caching, immutable audit trails, and decisions records. Runs are purchased in fixed packs, so capability never scales past an approval boundary without a deliberate choice. Regulated industries appear locked until that seat is active.
 
 Data control and on-prem 
