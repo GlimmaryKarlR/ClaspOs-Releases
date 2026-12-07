@@ -77,6 +77,27 @@ Security
 - Regulated-seat governance is in the software; legal and regulatory sign-off remains with the institution
 ClaspOS is a control system for local AI work. It gives an institution the evidence to show what it authorized, what limits it set, who stayed accountable, and how control would be restored — but accountability itself remains with the people and the organization.
 
+# ClaspShell
+
+What it is
+
+A native application window that acts as a working environment rather than a browser with tabs and an address bar. 
+
+The core idea
+A normal browser page is a guest in a sandbox. Local applications are host processes with your full user privileges. The browser deliberately keeps them apart — otherwise any website could read your files and run your software.
+
+ClaspShell inverts that boundary. The window is the host environment. Your local applications run through it, with Clasp capabilities available inside it. You log in once; that login is the trust boundary. Everything after inherits it, with no per-app install prompts or "Run anyway" dialogs.
+
+- Login once — authentication establishes the session; no downstream action re-prompts
+- Local apps run through it — device discovery, file writes, and application control are native capabilities, not page permissions
+- Everything encrypted — hybrid ML-KEM-768 + X25519 sessions, SHAKE256 keys, ChaCha20-Poly1305 records; ML-DSA/SLH-DSA for long-lived identity
+- On-prem and regulated seats — the same policies as the rest of ClaspOS, enforced server-side
+
+What it is not
+- Not a browser
+- Not a way to auto-approve OS security prompts — the environment is trusted instead
+- Not a hosted web app — it needs to be on the machine to control the machine
+
 # Quick Start
 Install
 
@@ -99,18 +120,12 @@ in the sidebar - click initiate clasp.
 2. Tag what you want used — @excel, @indesign, or a discovered device.
 3. Pick a Clasp (one app) or Cluster (a team of agents).
 4. Review the output in the artifact folder. Nothing writes live until you approve.
-Where things go
-Path	What's there
-dist/	Built web UI
-dist/server.cjs	Bundled local server
-data/	Seat state, run counters, workflow capture
-memory/lessons/	Per-seat lessons + industry master
-Cluster_Artifacts/	Generated files, manifests, app learnings
+
 
 First-run checklist
 - Local apps and devices appear in the Devices panel
 - A model provider is configured (local Ollama or your own key)
-- On-Prem Data Lock is set the way you want (Settings → Shield)
+- On-Prem Data is set the way you want (Settings → Shield)
 - Free-run counter shows 15
 - One test task completes and writes a file you can open
 
