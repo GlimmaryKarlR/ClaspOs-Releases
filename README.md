@@ -35,6 +35,7 @@ What's in the box
 - An Industry Atlas — a visual map of every device-to-application clasp
 
 Architecture
+
 ClaspOS is a local web application. A React interface runs in a window; a Node server on localhost:3000 does the real work — device discovery, application control, file writes, and agent orchestration. The browser only renders. All privilege stays in the local server and main process.
 
 Two kinds of work
