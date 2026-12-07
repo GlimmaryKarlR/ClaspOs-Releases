@@ -77,7 +77,7 @@ Security
 - Regulated-seat governance is in the software; legal and regulatory sign-off remains with the institution
 ClaspOS is a control system for local AI work. It gives an institution the evidence to show what it authorized, what limits it set, who stayed accountable, and how control would be restored — but accountability itself remains with the people and the organization.
 
-Quick Start
+# Quick Start
 Install
 
 One-line install (no dependencies):
@@ -91,7 +91,7 @@ irm https://raw.githubusercontent.com/GlimmaryKarlR/ClaspOs-Releases/main/instal
 Or download a native installer: macOS (Apple Silicon / Intel), Windows, or Linux from the latest release.
 
 
-First task
+# First task
 
 in the sidebar - click initiate clasp.
 
