@@ -6,7 +6,7 @@ Public distribution repository for **ClaspOS** standalone workstation binaries a
 
 ---
 
-## Latest Release: v0.7.5
+## Latest Release: v0.7.6
 
 
 What it is?
@@ -43,7 +43,7 @@ Unregulated workflows handle data without special obligations — design, engine
 
 Regulated workflows handle protected data — health records, financial records, legal privilege, government systems, safety-critical operations. The regulated seat unlocks every industry, data control with zero-knowledge redaction, vector caching, immutable audit trails, and decisions records. Runs are purchased in fixed packs, so capability never scales past an approval boundary without a deliberate choice. Regulated industries appear locked until that seat is active.
 
-Data control and on-prem 
+Data control and on-prem
 When enabled:
 - Cloud model calls are blocked at the client, with no environment-key fallback
 - Analytics and telemetry are killed before initialization
@@ -81,7 +81,7 @@ ClaspOS is a control system for local AI work. It gives an institution the evide
 
 What it is
 
-A native application window that acts as a working environment rather than a browser with tabs and an address bar. 
+A native application window that acts as a working environment rather than a browser with tabs and an address bar.
 
 The core idea
 A normal browser page is a guest in a sandbox. Local applications are host processes with your full user privileges. The browser deliberately keeps them apart — otherwise any website could read your files and run your software.
@@ -128,5 +128,3 @@ First-run checklist
 - On-Prem Data is set the way you want (Settings → Shield)
 - Free-run counter shows 15
 - One test task completes and writes a file you can open
-
-
