@@ -6,7 +6,7 @@ Public distribution repository for **ClaspOS** standalone workstation binaries a
 
 ---
 
-## Latest Release: v0.7.8
+## Latest Release: v0.7.9
 
 
 What it is?
@@ -33,6 +33,18 @@ What's in the box
 - 70+ emitter stacks — each with 20 tested targets and companion audit manifests
 - 10+ model providers — local open models or your own cloud endpoints
 - An Industry Atlas — a visual map of every device-to-application clasp
+
+What's new — Clasp Native, ClaspLLM, and kernel access in chat
+
+ClaspOS now ships with Clasp Native, a small native foundation that runs beside the workstation app rather than replacing it. It is a two-policy kernel: REGULATED is private, non-egress, and audited; UNREGULATED is shareable over an encrypted agent mesh. Each layer carries 39 industries, 78 in total, selected at runtime with `INDUSTRY <id>`. An industry cannot cross layers.
+
+Inside the kernel is ClaspLLM — a tiny transformer written from scratch in pure Rust, with no downloaded weights and no dependencies. Its fixed 127-token vocabulary produces bounded, in-domain control tokens only. It is policy-aware (it cannot emit another layer's industry token), routes CLASP intents such as design, health, lending, and education, and runs on the same deterministic core from the desktop to WASI edge runtimes. Today a hand-written prior biases the logits; training replaces that later.
+
+The root of trust is now the canonical pure-Rust port of the quantum hash from `quantumhasher2.py`, with a byte-identical Python reference. Boot identity, capability seals, and workload identity use that digest. REGULATED processes additionally carry HMAC-SHA256 attestations with the signing key held in the local macOS Keychain — never in git or in the browser — plus a hash-chained `AUDIT` / `VERIFY` trail. A research-only airlock diode is available: it passes typed, allowlisted aggregate summaries one way from REGULATED to UNREGULATED, never raw records or capabilities, and is off by default.
+
+The kernel is reachable directly from the main ClaspOS chat bar. Type `@ClaspKernel` (or `@app:ClaspKernel`) and the input becomes a kernel command line; replies appear inline with a small `<shell>` badge. Commands include `MODE R|U`, `INDUSTRY [id]`, `CLASP`, `PS`, `CAPS`, `TICK`, `IRQ`, `MEM`, `AUDIT`, `VERIFY`, and `LLM`. Type `@ClaspKernel exit` to return to normal ClaspOS. A bare-metal UEFI build and a VM serial-console path are the next step in the same interface, so the chat experience does not change when the transport does.
+
+Releases are now one command for both products: `npm run ship` for ClaspOS desktop installers and `make ship` for the Clasp Native kernel. Both build every platform, publish binaries as GitHub Release assets, keep only current-version documentation on the public releases repo main page, and prune stale assets.
 
 Architecture
 
