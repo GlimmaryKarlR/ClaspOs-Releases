@@ -98,7 +98,7 @@ if [ "$PLATFORM" = "mac" ]; then
   info "Mounting disk image"
   mkdir -p "$MOUNT_DIR"
   # Mount to a dedicated private mountpoint so volume names containing spaces
-  # (e.g. "ClaspOs 0.7.6") or prior mounts never break path resolution.
+  # (e.g. "ClaspOs 0.8.0") or prior mounts never break path resolution.
   hdiutil attach "$DMG" -nobrowse -noautoopen -readonly -mountpoint "$MOUNT_DIR" </dev/null >/dev/null || err "Could not mount DMG"
   MOUNTED=1
 
