@@ -1,13 +1,13 @@
-### Verified SHA-256 Checksums (v0.8.8)
+### Verified SHA-256 Checksums (v0.8.9)
 
 Customers can verify the authenticity and integrity of downloaded ClaspOS binaries before running them:
 
 | Platform / Binary | Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `ClaspOs-0.8.8-windows.exe` | 90.63 MB | `8df8ada047161ca440e9b79576b298e23e1f6e045f43f14571778fc119f82acb` |
-| `ClaspOs-0.8.8-mac-applesilicon.dmg` | 104.74 MB | `baa35088d7db9d57b31ccf0ceedfa66f7756a42c7c905c08e90ed53519eb4c44` |
-| `ClaspOs-0.8.8-mac-intel.dmg` | 108.98 MB | `92a4b4891311831ab33720d73aa7f1e4fb8ad15046a416607ebf8d83bad41560` |
-| `ClaspOs-0.8.8-linux.AppImage` | 116.03 MB | `aaac6026ddaa5141d80fd8efeef85a6e20d15e882a3d765012d56985d92838d5` |
+| `ClaspOs-0.8.9-windows.exe` | 90.66 MB | `8f09d438bf3ae42b00406c44d77c748ab78299a20b0917bca323e482a2c6326b` |
+| `ClaspOs-0.8.9-mac-applesilicon.dmg` | 104.75 MB | `d0cc1537e1857fc1ebd9d6e27e2d43a5bb5b84929be7063d891ac0c266b234ad` |
+| `ClaspOs-0.8.9-mac-intel.dmg` | 108.99 MB | `fe1b9f1cbc20c1c8109c3c810d42db5da4855aed8ea7e2254a28b5f31b371368` |
+| `ClaspOs-0.8.9-linux.AppImage` | 116.03 MB | `b3792bacbe9170b16eb511d7b6488c0fb914f9f948d3f6226b2aa24ef5894f04` |
 
 #### How to Verify Locally:
 * **macOS / Linux**: `shasum -a 256 <filename>` (or `sha256sum -c SHA256SUMS.txt`)
