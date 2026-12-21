@@ -6,7 +6,7 @@ Public distribution repository for **ClaspOS** standalone workstation binaries a
 
 ---
 
-## Latest Release: v0.8.9
+## Latest Release: v0.9.0
 
 
 What it is?
